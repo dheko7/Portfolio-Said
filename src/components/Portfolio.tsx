@@ -6,21 +6,21 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 const projects = [
   {
     title: 'DarKabira',
-    description: 'Sitio web de marca de bebidas tropicales premium. Diseño fresco, colores vivos y estética moderna.',
+    description: 'Sitio web de marca de bebidas',
     url: 'https://darkabira-c5cf-m0vynhg6f-dheko7s-projects.vercel.app/',
-    image: 'https://images.pexels.com/photos/1337824/pexels-photo-1337824.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/Users/said/Downloads/kabira.png',
   },
   {
     title: 'NeuraStyle',
-    description: 'Plataforma digital profesional para negocios. Interfaz limpia, organizada y moderna.',
+    description: 'Plataforma digital profesional para negocios.',
     url: 'https://neurastyle.vercel.app/',
-    image: 'https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/Users/said/Downloads/Neurastyle.png',
   },
   {
     title: 'Sabor & Alma',
-    description: 'Web elegante para restaurante contemporáneo. Diseño cálido con sistema de reservas y menú digital.',
+    description: 'Web elegante para restaurante contemporáneo.',
     url: 'https://react-typescript-vite-app.vercel.app/',
-    image: 'https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    image: '/Users/said/Downloads/Sabor y alma.png',
   },
 ];
 
