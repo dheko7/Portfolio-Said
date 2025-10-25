@@ -8,7 +8,7 @@ const projects = [
     title: 'DarKabira',
     description: 'Sitio web de marca de bebidas',
     url: 'https://darkabira-c5cf-m0vynhg6f-dheko7s-projects.vercel.app/',
-    image: '/Users/said/Downloads/kabira.png',
+    image: '/portfolio/darkabira.png',
   },
   {
     title: 'NeuraStyle',
